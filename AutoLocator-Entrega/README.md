@@ -1,6 +1,6 @@
 # AutoLocator · SoftNova
 
-Proyecto de Programación de Dispositivos Móviles (ISW211). Guarda la ubicación del estacionamiento y organiza gastos vehiculares. Los datos se conservan en Room (SQLite) y las fotos en el directorio privado de la aplicación.
+Proyecto de Programación de Dispositivos Móviles (ISW211). 
 
 ## Integrantes.
 
