@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.AutoLocator" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#2458D4</item>
+        <item name="android:statusBarColor">#F5F7FD</item>
+        <item name="android:navigationBarColor">#F5F7FD</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

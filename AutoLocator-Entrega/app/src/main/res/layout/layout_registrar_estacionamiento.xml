@@ -1,0 +1,23 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/AutoTitle" android:text="Registrar estacionamiento" />
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/AutoCard">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtEstadoUbicacion" style="@style/AutoAccent" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtCoordenadas" style="@style/AutoHeading" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtFechaEstacionamiento" style="@style/AutoText" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnUbicacion" style="@style/AutoButton" android:text="Obtener ubicación" />
+        <com.google.android.material.button.MaterialButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnAjustesUbicacion" style="@style/AutoButtonSecondary" android:text="Abrir ajustes de ubicación" android:visibility="gone" />
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/AutoCard">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/AutoHeading" android:text="Foto de referencia" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtFotoEstado" style="@style/AutoText" />
+                <ImageView android:layout_width="match_parent" android:layout_height="155dp" android:id="@+id/imgFoto" android:contentDescription="Foto de referencia" android:scaleType="centerInside" android:visibility="gone" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnFoto" style="@style/AutoButtonSecondary" android:text="Tomar foto" />
+        <com.google.android.material.button.MaterialButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnGuardarEstacionamiento" style="@style/AutoButton" android:text="Guardar estacionamiento" android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

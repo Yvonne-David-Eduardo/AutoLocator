@@ -1,0 +1,22 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/AutoTitle" android:text="AutoLocator" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/AutoHeading" android:text="Mi estacionamiento" />
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/AutoCard">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtEstadoEstacionamiento" style="@style/AutoHeading" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtDescripcionEstacionamiento" style="@style/AutoText" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnEstacionamiento" style="@style/AutoButton" android:text="Registrar estacionamiento" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/AutoHeading" android:text="Mis gastos" />
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/AutoSummaryCard">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/AutoSummaryLabel" android:text="Total del mes" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtTotal" style="@style/AutoSummaryValue" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnRegistrarGasto" style="@style/AutoButtonSecondary" android:text="Registrar gasto" />
+        <com.google.android.material.button.MaterialButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnHistorial" style="@style/AutoButtonSecondary" android:text="Ver historial" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,7 @@
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/AutoCard">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtCategoria" style="@style/AutoHeading" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtMonto" style="@style/AutoAccent" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtFechaGasto" style="@style/AutoText" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

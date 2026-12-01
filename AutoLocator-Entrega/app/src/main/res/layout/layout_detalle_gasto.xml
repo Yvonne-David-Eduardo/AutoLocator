@@ -1,0 +1,22 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/AutoTitle" android:text="Detalle del gasto" />
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/AutoCard">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtCategoria" style="@style/AutoHeading" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtMonto" style="@style/AutoAccent" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtFechaGasto" style="@style/AutoText" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/AutoCard">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/AutoHeading" android:text="Comprobante" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtFotoEstado" style="@style/AutoText" />
+                <ImageView android:layout_width="match_parent" android:layout_height="155dp" android:id="@+id/imgFoto" android:contentDescription="Comprobante" android:scaleType="centerInside" android:visibility="gone" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnEditar" style="@style/AutoButton" android:text="Editar gasto" />
+        <com.google.android.material.button.MaterialButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnEliminar" style="@style/AutoButtonSecondary" android:text="Eliminar gasto" />
+        <com.google.android.material.button.MaterialButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnVolverHistorial" style="@style/AutoButtonSecondary" android:text="Volver al historial" />
+    </LinearLayout>
+</ScrollView>

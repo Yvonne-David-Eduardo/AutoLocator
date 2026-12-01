@@ -1,0 +1,16 @@
+CREATE TABLE IF NOT EXISTS gasto (
+    id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+    cents INTEGER NOT NULL,
+    category TEXT NOT NULL,
+    day INTEGER NOT NULL,
+    photoUri TEXT
+);
+
+CREATE TABLE IF NOT EXISTS estacionamiento (
+    id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+    latitude REAL NOT NULL,
+    longitude REAL NOT NULL,
+    recordedAt INTEGER NOT NULL,
+    active INTEGER NOT NULL,
+    photoUri TEXT
+);
